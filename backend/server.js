@@ -20,6 +20,9 @@ app.use("/upload", uploadRoutes);
 const dataRoutes = require("./routes/data");
 app.use("/api", dataRoutes);
 
+const customerRoutes = require("./routes/customers");
+app.use("/api", customerRoutes);
+
 app.listen(5000, () => console.log("Server running on port 5000"));
 
 
