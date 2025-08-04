@@ -23,6 +23,10 @@ app.use("/api", dataRoutes);
 const customerRoutes = require("./routes/customers");
 app.use("/api", customerRoutes);
 
+const orderRoutes = require("./routes/orders");
+app.use("/api", orderRoutes);
+
+
 app.listen(5000, () => console.log("Server running on port 5000"));
 
 
